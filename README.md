@@ -1,6 +1,6 @@
 # COMS — Cable Operator Management System
 
-A Flutter mobile app for a single cable / set-top box operator built with a normalized **Riverpod** state store (`flutter_riverpod`), **Cloud Firestore** (`cloud_firestore`), **`fl_chart`**, and Material 3 UI.
+A Flutter mobile app for cable / set-top box operators built with a normalized **Riverpod** state store (`flutter_riverpod`), **Cloud Firestore** (`cloud_firestore`), **`fl_chart`**, and Material 3 UI.
 
 ## Features
 - **Home (Insights):** Total collected revenue (Cash & UPI), editable operational expenses with Net Profit/Loss, 6-month revenue bar chart, Best-Seller Plans ranking, Overdue & Expired alerts, New Payment flow, and Excel (`.xlsx`) / PDF (`.pdf`) report export.
